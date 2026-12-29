@@ -1,5 +1,12 @@
 # EasyPill V0
 
+> [!IMPORTANT]
+> **EasyPill is completely open source, all of the files are right here in this repository, and the project now has its own website: [easypill.health](https://easypill.health)**
+>
+> The website tracks the whole project and everything around it, including the build log, new versions and all of the releases.
+>
+> **WANT TO KNOW WHEN SOMETHING NEW COMES OUT? [SEE THE LATEST UPDATES AND SUBSCRIBE HERE](https://easypill.health/updates/)** and you'll get an email about every new release!
+
 ![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)
 ![Status](https://img.shields.io/badge/Status-Working_Prototype-orange)
 ![Platform](https://img.shields.io/badge/Platform-ESP32--C3-blue)
