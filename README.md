@@ -1,7 +1,7 @@
 # EasyPill V0
 
 > [!IMPORTANT]
-> **EasyPill is completely open source, all of the files are right here in this repository, and the project now has its own website: [easypill.health](https://easypill.health)**
+> **EasyPill V0 is completely open source, all of the files are right here in this repository, and the project now has its own website: [easypill.health](https://easypill.health)**
 >
 > The website tracks the whole project and everything around it, including the build log, new versions and all of the releases.
 >
